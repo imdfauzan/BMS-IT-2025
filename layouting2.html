@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coba-coba layouting</title>
+    <style>
+        body {
+            font-family: poppins, sans-serif;
+            background-color: #dccfcf;
+            text-align: center;
+            width: 100%;
+            margin: 0;}
+        .container1 {
+            display: flex;
+            background: rgb(107, 128, 184);
+            justify-content: center;
+            border-radius: 10px;
+            margin-bottom: 5px;
+        }
+        .container1 p {
+            color: tomato;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 1px;
+        }
+        .container2 {
+            display: flex;
+            background: rgb(169, 165, 79);
+            justify-content: space-around;
+            border-radius: 10px;
+            margin-bottom: 5px;
+        }
+        .container2 p {
+            color: rgb(77, 23, 14);
+            border: 2px solid black;
+            padding: 10px;
+            margin: 1px;
+        }
+        .container3 {
+            display: flex;
+            background: rgb(181, 151, 205);
+            justify-content: right;
+            border-radius: 10px;
+        }
+        .container3 p {
+            color: rgb(235, 228, 226);
+            border: 2px solid black;
+            padding: 10px;
+            margin: 1px;
+        }
+        .halfdiv {
+            display: flex;
+            height: 100px;
+            margin-top: 5px;
+        }
+        .yellow {
+            background: rgb(138, 185, 186);
+            width: 50%;
+        }
+        .green {
+            background: green;
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <h1>LAYOUTING</h1>
+    <div class="container1">
+        <p>ITEM 1</p>
+        <p>ITEM 2</p>
+        <p>ITEM 3</p>  
+    </div>
+    <div class="container2">
+        <p>ITEM 1</p>
+        <p>ITEM 2</p>
+        <p>ITEM 3</p>  
+    </div>
+    <div class="container3">
+        <p>ITEM 1</p>
+        <p>ITEM 2</p>
+        <p>ITEM 3</p>  
+    </div>
+    <div class="halfdiv">
+        <div class="yellow"></div>
+        <div class="green"></div>
+    </div>
+</body>
+</html>
